@@ -5,7 +5,7 @@ go 1.27.5
 require (
 	github.com/Masterminds/semver/v3 v3.5.0
 	github.com/keybase/go-crypto v0.0.0-20200123153347-de78d2cb44f4
-	github.com/onsi/gomega v1.47.3
+	github.com/onsi/gomega v1.47.4
 	github.com/paketo-buildpacks/libdependency v0.2.2
 	github.com/paketo-buildpacks/packit/v2 v2.26.0
 	github.com/sclevine/spec v1.4.0
